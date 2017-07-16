@@ -7,8 +7,8 @@
 * 一套生成规则mybatis xml工具
 * 动态的切换数据源
 * 一套异常处理机制
-* 个推推送成
-* jdk8特性测代码
+* 个推推送
+* jdk8特性测试代码
 * 自定义PropertiesLoader文件读取器
 * IAP支付 苹果服务器验证util
 * 一套通过加盐的加密util
